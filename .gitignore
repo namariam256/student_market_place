@@ -1,0 +1,9 @@
+﻿.venv/
+venv/
+__pycache__/
+*.py[cod]
+.vscode/
+app_backup/
+student_market_place/
+.env
+**/.env
